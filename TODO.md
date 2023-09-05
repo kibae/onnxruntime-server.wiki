@@ -1,8 +1,7 @@
-# TODO
 - [x] CUDA support
 - [x] Standalone daemon
 - [ ] cmake install
-- [ ] CI pipeline
+- [x] CI pipeline
 - [ ] Docker image
 - [ ] Logger
 - [ ] Windows support
