@@ -1,8 +1,11 @@
-- [x] CUDA support
-- [x] Standalone daemon
 - [ ] cmake install
-- [x] CI pipeline
 - [ ] Docker image
-- [x] Logger
 - [ ] Windows support
 - [ ] Binary release
+- [ ] GPU information
+
+## Done
+- [x] CUDA support
+- [x] Standalone daemon
+- [x] CI pipeline
+- [x] Logger
