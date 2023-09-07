@@ -3,5 +3,6 @@
 - [ ] cmake install
 - [x] CI pipeline
 - [ ] Docker image
-- [ ] Logger
+- [x] Logger
 - [ ] Windows support
+- [ ] Binary release
