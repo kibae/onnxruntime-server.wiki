@@ -1,3 +1,4 @@
+- [ ] Error handling
 - [ ] Docker image
 - [ ] Windows support
 - [ ] Binary release
