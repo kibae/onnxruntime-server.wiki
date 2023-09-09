@@ -1,5 +1,6 @@
 - [ ] Docker image
 - [ ] Windows support
+- [ ] CentOS support
 - [ ] Binary release
 - [ ] GPU information
 
