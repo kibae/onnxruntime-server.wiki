@@ -2,7 +2,6 @@
 - [ ] Windows support
 - [ ] Binary release
 - [ ] GPU information
-- [ ] Prepare session
 
 ## Done
 - [x] CUDA support
@@ -12,3 +11,4 @@
 - [x] cmake install
 - [x] Swagger support
 - [x] Error handling
+- [x] Prepare session
