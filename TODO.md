@@ -2,6 +2,7 @@
 - [ ] Windows support
 - [ ] Binary release
 - [ ] GPU information
+- [ ] Prepare session
 
 ## Done
 - [x] CUDA support
