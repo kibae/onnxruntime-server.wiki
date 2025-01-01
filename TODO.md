@@ -1,4 +1,3 @@
-- [ ] Docker image
 - [ ] Windows support
 - [ ] CentOS support
 - [ ] Binary release
@@ -13,3 +12,4 @@
 - [x] Swagger support
 - [x] Error handling
 - [x] Prepare session
+- [x] Docker image
