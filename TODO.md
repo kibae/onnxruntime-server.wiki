@@ -1,4 +1,3 @@
-- [ ] Windows support
 - [ ] CentOS support
 - [ ] Binary release
 - [ ] GPU information
@@ -13,3 +12,4 @@
 - [x] Error handling
 - [x] Prepare session
 - [x] Docker image
+- [x] Windows support
